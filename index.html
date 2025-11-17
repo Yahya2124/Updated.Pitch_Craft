@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+    <title>PitchCraft - AI Startup Partner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --brand-primary: #4338CA;
+        --brand-secondary: #6D28D9;
+        --base-100: #FFFFFF;
+        --base-200: #F1F5F9;
+        --base-300: #E2E8F0;
+        --text-primary: #0F172A;
+        --text-secondary: #475569;
+        --bg-gradient: radial-gradient(circle at 1px 1px, #E2E8F0 1px, transparent 0);
+      }
+      html.dark {
+        --brand-primary: #4F46E5;
+        --brand-secondary: #7C3AED;
+        --base-100: #0F172A;
+        --base-200: #1E293B;
+        --base-300: #334155;
+        --text-primary: #F8FAFC;
+        --text-secondary: #CBD5E1;
+        --bg-gradient: radial-gradient(circle at 1px 1px, #334155 1px, transparent 0);
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--base-100);
+        background-image: var(--bg-gradient);
+        background-size: 2rem 2rem;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fadeIn {
+        animation: fadeIn 0.5s ease-out forwards;
+      }
+    </style>
+    <script>
+      // Set theme on initial load
+      (function() {
+        const theme = localStorage.getItem('pitchcraft-theme') || 'dark';
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
+        }
+      })();
+    </script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              'brand-primary': 'var(--brand-primary)',
+              'brand-secondary': 'var(--brand-secondary)',
+              'base-100': 'var(--base-100)',
+              'base-200': 'var(--base-200)',
+              'base-300': 'var(--base-300)',
+              'text-primary': 'var(--text-primary)',
+              'text-secondary': 'var(--text-secondary)',
+            },
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.1",
+    "jspdf": "https://aistudiocdn.com/jspdf@^2.5.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="text-text-primary bg-base-100">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
